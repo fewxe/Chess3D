@@ -1,0 +1,56 @@
+{
+    "name": "Look",
+    "maps": [
+        {
+            "name": "CameraControl",
+            "id": "017fcf1e-259c-42eb-82e0-c2a31450e212",
+            "actions": [
+                {
+                    "name": "Look",
+                    "type": "Value",
+                    "id": "1e81825b-ce97-4b4f-b66b-b22eb0dde598",
+                    "expectedControlType": "Vector2",
+                    "processors": "ScaleVector2(x=5,y=5)",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "One Modifier",
+                    "id": "db9c148a-1095-4a9a-a302-b381917ba64d",
+                    "path": "OneModifier",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Look",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "modifier",
+                    "id": "8466b58e-2455-4e57-876b-a494a9cf1ec5",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Look",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "binding",
+                    "id": "202f4618-fd59-4f24-af2b-687a5adf5388",
+                    "path": "<Mouse>/delta",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Look",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
